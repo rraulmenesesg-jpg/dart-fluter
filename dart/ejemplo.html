@@ -1,0 +1,1105 @@
+<!DOCTYPE html>
+<html lang="es-mx">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ejemplo</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+  <header>
+    <img src="assets/logo2.jpg" alt="Logo Dart" class="logo">
+    <h1>Lenguaje Dart</h1>
+    <p>Desarrolla aplicaciones modernas para Web, Móvil y Escritorio</p>
+  </header>
+
+  <nav>
+    <a href="index.html">Inicio</a>
+    <a href="historia.html">Historia</a>
+    <a href="caracteristicas.html">Características</a>
+    <a href="ventajas.html">Ventajas</a>
+    <a href="ejemplo.html" class="active">Ejemplo</a>
+  </nav>
+  <main>
+    <section>
+
+    <h2>Ejemplos de Dart </h2>
+    <p class="pie_De_Paguina">
+      En estos ejemplos ocuparemos flutter para un mayor entedimento de dart 
+    </p>
+
+    <h3>Ejemplo 1- en el siguiente codigo veras como hacer un menu despagable <code>Drawer</code></h3>
+      <div class="container2">
+        <div class="imgcode">
+          <img src="assets/asd.png" alt="Imagen">
+        </div>
+        <div class="code-box">
+          <code>
+import 'package:flutter/cupertino.dart';
+import 'package:flutter/material.dart';
+
+void main() {
+  runApp(MyApp());
+}
+
+class MyApp extends StatelessWidget {
+  @override
+  Widget build(BuildContext context) {
+    return MaterialApp(
+      title: "TID 401",
+      home: Scaffold(
+        appBar: AppBar(
+          title: Text(
+            "Classroom",
+            style: TextStyle(
+              fontSize: 28,
+              color: Colors.black,
+              fontWeight: FontWeight.bold,
+            ),
+          ),
+          backgroundColor: Colors.white,
+        ),
+        body: Column(
+          children: [
+            Container(
+              height: 250,
+              width: 250,
+              margin: EdgeInsets.all(10),
+              alignment: Alignment.center,
+              decoration: BoxDecoration(
+                color: Colors.purple,
+                borderRadius: BorderRadius.circular(15),
+              ),
+              child: Text(
+                "Desarrollo de aplicaciones web",
+                style: TextStyle(
+                  color: Colors.white,
+                  fontSize: 18,
+                  fontWeight: FontWeight.w500,
+                ),
+                textAlign: TextAlign.center,
+              ),
+            ),
+            Container(
+              height: 50,
+              width: 100,
+              margin: EdgeInsets.all(10),
+              alignment: Alignment.center,
+              decoration: BoxDecoration(
+                color: Colors.green,
+                borderRadius: BorderRadius.circular(15),
+              ),
+              child: Text(
+                "Alan",
+                style: TextStyle(
+                  color: Colors.white,
+                  fontSize: 16,
+                  fontWeight: FontWeight.bold,
+                ),
+              ),
+            ),
+          ],
+        ),
+        drawer: Drawer(
+          backgroundColor: Colors.white,
+          child: ListView(
+            padding: EdgeInsets.all(8.0),
+            children: [
+              ListTile(
+                leading: Icon(Icons.home, color: Colors.black, size: 25),
+                title: Text(
+                  "Inicio",
+                  style: TextStyle(color: Colors.black, fontSize: 20),
+                ),
+                onTap: () {},
+              ),
+              ListTile(
+                leading:
+                    Icon(Icons.calendar_month, color: Colors.black, size: 25),
+                title: Text(
+                  "Calendario",
+                  style: TextStyle(color: Colors.black, fontSize: 20),
+                ),
+                onTap: () {},
+              ),
+              ListTile(
+                leading:
+                    Icon(Icons.person_2_sharp, color: Colors.black, size: 25),
+                title: Text(
+                  "Clases Impartidas",
+                  style: TextStyle(color: Colors.black, fontSize: 20),
+                ),
+                onTap: () {},
+              ),
+              ListTile(
+                leading: Icon(Icons.folder, color: Colors.black, size: 25),
+                title: Text(
+                  "Para revisar",
+                  style: TextStyle(color: Colors.black, fontSize: 20),
+                ),
+                onTap: () {},
+              ),
+              ListTile(
+                leading: Icon(Icons.circle, color: Colors.black, size: 25),
+                title: Text(
+                  "ESTADÍA SEP-DIC 2025",
+                  style: TextStyle(color: Colors.black, fontSize: 20),
+                ),
+                onTap: () {},
+              ),
+              ListTile(
+                leading: Icon(Icons.circle, color: Colors.black, size: 25),
+                title: Text(
+                  "DESARROLLO PARA DISPOSITIVOS",
+                  style: TextStyle(color: Colors.black, fontSize: 20),
+                ),
+                onTap: () {},
+              ),
+              ListTile(
+                leading: Icon(Icons.circle, color: Colors.black, size: 25),
+                title: Text(
+                  "WEB INTEGRAL 901 (2025)",
+                  style: TextStyle(color: Colors.black, fontSize: 20),
+                ),
+                onTap: () {},
+              ),
+              ListTile(
+                leading: Icon(Icons.circle, color: Colors.black, size: 25),
+                title: Text(
+                  "APLICACIONES WEB 401 (2025)",
+                  style: TextStyle(color: Colors.black, fontSize: 20),
+                ),
+                onTap: () {},
+              ),
+              ListTile(
+                leading: Icon(Icons.circle, color: Colors.black, size: 25),
+                title: Text(
+                  "DESARROLLO DE APLICACIONES",
+                  style: TextStyle(color: Colors.black, fontSize: 20),
+                ),
+                onTap: () {},
+              ),
+              ListTile(
+                leading: Icon(Icons.archive, color: Colors.black, size: 25),
+                title: Text(
+                  "Clases Archivadas",
+                  style: TextStyle(color: Colors.black, fontSize: 20),
+                ),
+                onTap: () {},
+              ),
+              ListTile(
+                leading: Icon(Icons.settings, color: Colors.black, size: 25),
+                title: Text(
+                  "Ajustes",
+                  style: TextStyle(color: Colors.black, fontSize: 20),
+                ),
+                onTap: () {},
+              ),
+            ],
+          ),
+        ),
+        backgroundColor: const Color.fromARGB(255, 201, 200, 197),
+      ),
+    );
+  }
+}
+          </code>
+        </div>
+      </div>
+    <h3>Qué es un Drawer?</h3>
+    <p>
+      Un <strong>Drawer</strong> es un panel lateral que se desliza desde el borde de la pantalla, generalmente desde la izquierda. 
+      Se utiliza para mostrar opciones de navegación o menús adicionales sin ocupar espacio en la interfaz principal. 
+      En Flutter, el Drawer se implementa dentro de un <code>Scaffold</code> y se abre al presionar el ícono de menú (☰) o al deslizar desde el borde lateral.
+    </p>
+
+    <h3>Ejemplo 2- en el siguiente codigo veras como podemos utilizar los <code>GridView,Container</code> </h3>
+      <div class="container2">
+        <div class="code-box">
+          <code>
+import 'package:flutter/cupertino.dart';
+import 'package:flutter/material.dart';
+
+void main() {
+  runApp(MyApp());
+}
+
+Widget _myCard({
+  required String section1Title,
+  required String section1Subtitle,
+  required String section2Text,
+  required Color colorSection2,
+  required String letter,
+  required String section1ImageUrl,
+  required Color circleBgColor,
+  required Color overlayColor,
+}) {
+  return Container(
+    width: 250,
+    height: 220,
+    decoration: BoxDecoration(
+      color: Colors.white,
+      borderRadius: BorderRadius.circular(12),
+      boxShadow: [
+        BoxShadow(
+          color: Colors.black12,
+          blurRadius: 4,
+          offset: Offset(2, 2),
+        ),
+      ],
+    ),
+    child: Stack(
+      clipBehavior: Clip.none,
+      children: [
+        Column(
+          children: [
+            SizedBox(
+              height: 105,
+              child: Stack(
+                children: [
+                  // Imagen de fondo
+                  Container(
+                    decoration: BoxDecoration(
+                      borderRadius: BorderRadius.only(
+                        topLeft: Radius.circular(12),
+                        topRight: Radius.circular(12),
+                      ),
+                      image: DecorationImage(
+                        image: NetworkImage(section1ImageUrl),
+                        fit: BoxFit.cover,
+                      ),
+                    ),
+                  ),
+                  // Capa semitransparente negra para que se vea el texto
+                  Container(
+                    decoration: BoxDecoration(
+                      borderRadius: BorderRadius.only(
+                        topLeft: Radius.circular(12),
+                        topRight: Radius.circular(12),
+                      ),
+                      color: overlayColor.withOpacity(0.5),
+                    ),
+                    padding: EdgeInsets.symmetric(horizontal: 12, vertical: 8),
+                    alignment: Alignment.centerLeft,
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      mainAxisAlignment: MainAxisAlignment.center,
+                      children: [
+                        Text(
+                          section1Title,
+                          style: TextStyle(color: Colors.white, fontSize: 16, fontWeight: FontWeight.bold),
+                          maxLines: 2,
+                          overflow: TextOverflow.ellipsis,
+                        ),
+                        SizedBox(height: 4),
+                        Text(
+                          section1Subtitle,
+                          style: TextStyle(color: Colors.white70, fontSize: 14),
+                          maxLines: 1,
+                          overflow: TextOverflow.ellipsis,
+                        ),
+                      ],
+                    ),
+                  ),
+                ],
+              ),
+            ),
+            SizedBox(
+              height: 190,
+              child: Container(
+                color: colorSection2,
+                alignment: Alignment.topLeft,
+                padding: EdgeInsets.symmetric(horizontal: 12),
+                child: Text(
+                  section2Text,
+                  style: TextStyle(color: Colors.black, fontSize: 16),
+                ),
+              ),
+            ),
+            Divider(),
+            SizedBox(
+              height: 25,
+              child: Container(
+                padding: EdgeInsets.symmetric(horizontal: 8),
+                alignment: Alignment.centerRight,
+                child: Row(
+                  mainAxisSize: MainAxisSize.min,
+                  children: [
+                    IconButton(
+                      onPressed: () {},
+                      icon: Icon(Icons.badge_outlined),
+                      splashRadius: 20,
+                      padding: EdgeInsets.zero,
+                      constraints: BoxConstraints(),
+                    ),
+                    SizedBox(width: 26,),
+                    IconButton(
+                      onPressed: () {},
+                      icon: Icon(Icons.folder_outlined),
+                      splashRadius: 20,
+                      padding: EdgeInsets.zero,
+                      constraints: BoxConstraints(),
+                    ),
+                    SizedBox(width: 26,),
+                    IconButton(
+                      onPressed: () {},
+                      icon: Icon(Icons.more_vert),
+                      splashRadius: 20,
+                      padding: EdgeInsets.zero,
+                      constraints: BoxConstraints(),
+                    ),
+                    SizedBox(width: 26,),
+                  ],
+                ),
+              ),
+            ),
+          ],
+        ),
+        Positioned(
+          top: 75,
+          right: 10,
+          child: CircleAvatar(
+            radius: 30,
+            backgroundColor: circleBgColor,
+            child: Text(
+              letter,
+              style: TextStyle(color: Colors.white, fontWeight: FontWeight.bold, fontSize: 24),
+            ),
+          ),
+        ),
+      ],
+    ),
+  );
+}
+
+class MyApp extends StatelessWidget {
+  @override
+  Widget build(BuildContext context) {
+    return MaterialApp(
+      title: "TID 401",
+      home: Scaffold(
+        appBar: AppBar(
+          backgroundColor: Colors.white,
+          elevation: 1,
+          iconTheme: IconThemeData(color: Colors.black),
+          title: Row(
+            children: [
+              Image.network(
+                'https://upload.wikimedia.org/wikipedia/commons/5/59/Google_Classroom_Logo.png',
+                height: 30,
+              ),
+              SizedBox(width: 8),
+              Text(
+                "Classroom",
+                style: TextStyle(
+                  fontSize: 22,
+                  color: Colors.black,
+                  fontWeight: FontWeight.w500,
+                ),
+              ),
+            ],
+          ),
+          actions: [
+            IconButton(
+              icon: Icon(Icons.add_outlined, color: Colors.black),
+              onPressed: () {},
+            ),
+            IconButton(
+              icon: Icon(Icons.apps, color: Colors.black),
+              onPressed: () {},
+            ),
+            Padding(
+              padding: const EdgeInsets.only(right: 12.0),
+              child: CircleAvatar(
+                radius: 18,
+                backgroundColor: Colors.deepPurple,
+                child: Text(
+                  "N",
+                  style: TextStyle(color: Colors.white),
+                ),
+              ),
+            )
+          ],
+        ),
+        drawer: Drawer(
+          child: ListView(
+            children: [
+              ListTile(
+                leading: Icon(Icons.home),
+                title: Text("Inicio"),
+                onTap: () {},
+              ),
+              ListTile(
+                leading: Icon(Icons.calendar_month),
+                title: Text("Calendario"),
+                onTap: () {},
+              ),
+              ListTile(
+                leading: Icon(Icons.school),
+                title: Text("Cursos en los que te has in..."),
+                onTap: () {},
+              ),
+              ListTile(
+                leading: Icon(Icons.assignment_outlined),
+                title: Text("Para revisar"),
+                onTap: () {},
+              ),
+              ListTile(
+                leading: CircleAvatar(
+                  backgroundColor: Colors.brown,
+                  radius: 16,
+                  child: Text(
+                    "T",
+                    style: TextStyle(color: Colors.white),
+                  ),
+                ),
+                title: Text("TSU TID 401 ANÁLISIS DE DISEÑO DE SOFTWAR"),
+                subtitle: Text("TID"),
+                onTap: () {},
+              ),
+              ListTile(
+                leading: CircleAvatar(
+                  backgroundColor: Colors.deepPurple,
+                  radius: 16,
+                  child: Text(
+                    "D",
+                    style: TextStyle(color: Colors.white),
+                  ),
+                ),
+                title: Text("DESARROLLO DE APLICACIONES MOVILES 401 (2025)"),
+                subtitle: Text("TID"),
+                onTap: () {},
+              ),
+              ListTile(
+                leading: CircleAvatar(
+                  backgroundColor: Colors.brown,
+                  radius: 16,
+                  child: Text(
+                    "C",
+                    style: TextStyle(color: Colors.white),
+                  ),
+                ),
+                title: Text("CALCULO DE VARIAS VARIABLES"),
+                subtitle: Text("TID"),
+                onTap: () {},
+              ),
+              ListTile(
+                leading: CircleAvatar(
+                  backgroundColor: Colors.brown,
+                  radius: 16,
+                  child: Text(
+                    "L",
+                    style: TextStyle(color: Colors.white),
+                  ),
+                ),
+                title: Text("TID 401 Tutoría"),
+                subtitle: Text("TID"),
+                onTap: () {},
+              ),
+              ListTile(
+                leading: CircleAvatar(
+                  backgroundColor:  Colors.green,
+                  radius: 16,
+                  child: Text(
+                    "A",
+                    style: TextStyle(color: Colors.white),
+                  ),
+                ),
+                title: Text("Apl. Web TID-401"),
+                subtitle: Text("TID"),
+                onTap: () {},
+              ),
+
+              ListTile(
+                leading: CircleAvatar(
+                  backgroundColor:  Colors.green,
+                  radius: 16,
+                  child: Text(
+                    "E",
+                    style: TextStyle(color: Colors.white),
+                  ),
+                ),
+                title: Text("Estr. de Datos TID-401"),
+                subtitle: Text("TID"),
+                onTap: () {},
+              ),
+
+              ListTile(
+                leading: CircleAvatar(
+                  backgroundColor:  Colors.orange,
+                  radius: 16,
+                  child: Text(
+                    "|",
+                    style: TextStyle(color: Colors.white),
+                  ),
+                ),
+                title: Text("|403"),
+                subtitle: Text("TID"),
+                onTap: () {},
+              ),
+
+              ListTile(
+                leading: Icon(Icons.archive),
+                title: Text("Clases archivadas"),
+                onTap: () {},
+              ),
+              ListTile(
+                leading: Icon(Icons.settings),
+                title: Text("Ajustes"),
+                onTap: () {},
+              ),
+            ],
+          ),
+        ),
+        body: Padding(
+          padding: const EdgeInsets.all(12.0),
+          child: GridView.count(
+            crossAxisCount: 4,
+            mainAxisSpacing: 12,
+            crossAxisSpacing: 12,
+            children: [
+              _myCard(
+                section1Title: "TSU TID 401 ANÁLISIS DE DISEÑO DE SOFTWARE",
+                section1Subtitle: "karla Gisela Sanchez Castillo",
+                section2Text: "Se entrega hoy:",
+                colorSection2: Colors.white,
+                letter: "k",
+                section1ImageUrl: 'https://utvam.edu.mx/img/UTVAM_Logo.png',
+                circleBgColor: Colors.brown,
+                overlayColor: Color.fromARGB(255, 205, 80, 156),
+              ),
+              _myCard(
+                section1Title: "DESARROLLO DE APLICACIONES MOVILES 401 (2025)",
+                section1Subtitle: "Mario Alberto Gea Pérez",
+                section2Text: "Se entrega hoy:",
+                colorSection2: Colors.white,
+                letter: "M",
+                section1ImageUrl: 'https://utvam.edu.mx/img/UTVAM_Logo.png',
+                circleBgColor: Colors.deepPurple,
+                overlayColor: Color.fromARGB(255, 205, 80, 156),
+              ),
+              _myCard(
+                section1Title: "CALCULO DE VARIAS VARIABLES",
+                section1Subtitle: "Luis Fernando Carpio Rodriguez",
+                section2Text: "Se entrega hoy:",
+                colorSection2: Colors.white,
+                letter: "L",
+                section1ImageUrl: 'https://guide.gg/wp-content/uploads/2023/12/Kalkulator-Xiaomi-Cara-Gunakanny.jpg',
+                circleBgColor: Colors.brown,
+                overlayColor: Color.fromARGB(255, 68, 91, 99),
+              ),
+              _myCard(
+                section1Title: "TID 401 TUTORIA",
+                section1Subtitle: "María José Sánchez Martínez",
+                section2Text: "Se entrega hoy:",
+                colorSection2: Colors.white,
+                letter: "M",
+                section1ImageUrl: 'https://utvam.edu.mx/img/UTVAM_Logo.png',
+                circleBgColor: Colors.brown,
+                overlayColor: Color.fromARGB(255, 212, 146, 77),
+              ),
+              _myCard(
+                section1Title: "Apl. Web TID-401",
+                section1Subtitle: "Ruben Ramirez Gomez",
+                section2Text: "Se entrega hoy:",
+                colorSection2: Colors.white,
+                letter: "R",
+                section1ImageUrl: 'https://utvam.edu.mx/img/UTVAM_Logo.png',
+                circleBgColor: Colors.green,
+                overlayColor: Color.fromARGB(255, 205, 80, 156),
+              ),
+              _myCard(
+                section1Title: "Estr. de Datos TID-401",
+                section1Subtitle: "Ruben Ramirez Gomez",
+                section2Text: "Se entrega hoy:",
+                colorSection2: Colors.white,
+                letter: "R",
+                section1ImageUrl: 'https://utvam.edu.mx/img/UTVAM_Logo.png',
+                circleBgColor: Colors.green,
+                overlayColor: Color.fromARGB(255, 205, 80, 156),
+              ),
+              _myCard(
+                section1Title: "|401",
+                section1Subtitle: "LIZBETH ESTEFANIA CASTILLO CAMPOS",
+                section2Text: "Se entrega hoy:",
+                colorSection2: Colors.white,
+                letter: "L",
+                section1ImageUrl: 'https://utvam.edu.mx/img/UTVAM_Logo.png',
+                circleBgColor: Colors.deepOrange,
+                overlayColor: Color.fromARGB(255, 159, 103, 207),
+              ),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+}
+          </code>
+        </div>
+      </div>
+    <div >
+      <img src="assets/asd2.png" class="img" >
+    </div>
+    <h3>Qué estamos haciendo aquí?</h3>
+    <p>
+      En este ejemplo se muestra cómo crear una aplicación en Flutter que utiliza un menú lateral deslizable 
+      llamado <strong>Drawer</strong> y una cuadrícula de tarjetas personalizadas. El Drawer permite acceder a 
+      diferentes secciones, como Inicio, Calendario y Ajustes, mientras que en el cuerpo de la aplicación 
+      se visualizan tarjetas que representan distintas materias o cursos. Cada tarjeta contiene el nombre 
+      del curso, el docente y un ícono de identificación, simulando el diseño de plataformas educativas 
+      como Google Classroom. Este proyecto combina el uso de widgets como <code>Scaffold</code>, 
+      <code>AppBar</code>, <code>Drawer</code> y <code>GridView</code> para construir una interfaz moderna, 
+      organizada y funcional.
+    </p>
+
+    <h3>Ejemplo 3- en el siguiente codigo veras como utilizar un <code>AlertDialog</code>></h3>
+      <div class="container2">
+        <div class="imgcode">
+          <img src="assets/asd3.png" alt="Imagen">
+        </div>
+        <div class="code-box">
+          <code>
+import 'package:flutter/material.dart';
+
+void main() {
+  runApp(MyApp());
+}
+
+class MyApp extends StatelessWidget {
+  const MyApp({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return MaterialApp(
+      debugShowCheckedModeBanner: false, // Quita la etiqueta de debug
+      home: Scaffold(
+        appBar: AppBar(
+          title: const Text('Ejemplo de Alerta'),
+          backgroundColor: Colors.deepPurple,
+        ),
+        body: const Center(
+          child: DialogExample(),
+        ),
+      ),
+    );
+  }
+}
+
+class DialogExample extends StatelessWidget {
+  const DialogExample({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return TextButton(
+      onPressed: () => showDialog<String>(
+        context: context,
+        builder: (BuildContext context) => AlertDialog(
+          backgroundColor: Colors.deepPurple,
+          title: const Text(
+            'Advertencia de Seguridad',
+            style: TextStyle(color: Colors.amber, fontSize: 30),
+          ),
+          content: const Text(
+            "Tu proyecto está a punto de explotar",
+            style: TextStyle(color: Colors.amber, fontSize: 20),
+          ),
+          actions: <Widget>[
+            TextButton(
+              onPressed: () => Navigator.pop(context, 'Cancel'),
+              child: const Text(
+                'Cancelar',
+                style: TextStyle(fontSize: 20, fontWeight: FontWeight.bold),
+              ),
+              style: TextButton.styleFrom(
+                foregroundColor: Colors.amber,
+                backgroundColor: Colors.pink,
+              ),
+            ),
+            TextButton(
+              onPressed: () => Navigator.pop(context, 'OK'),
+              child: const Text(
+                'OK',
+                style: TextStyle(fontSize: 20, fontWeight: FontWeight.bold),
+              ),
+              style: TextButton.styleFrom(
+                foregroundColor: Colors.amber,
+                backgroundColor: Colors.pink,
+              ),
+            ),
+          ],
+        ),
+      ),
+      child: const Text(
+        "Mostrar Alerta",
+        style: TextStyle(fontSize: 20, color: Colors.deepPurple),
+      ),
+    );
+  }
+}
+          </code>
+        </div>
+      </div>
+    <h3>Qué es un un AlertDialog?</h3>
+    <p>
+        En este ejemplo se demuestra cómo utilizar un <strong>AlertDialog</strong> en Flutter para mostrar 
+        una alerta emergente en pantalla. Al presionar el botón <em>“Mostrar Alerta”</em>, se abre una 
+        ventana de diálogo con un mensaje de advertencia y dos botones de acción: <strong>Cancelar</strong> 
+        y <strong>OK</strong>. Este tipo de componente se usa comúnmente para mostrar mensajes importantes, 
+        advertencias o confirmaciones al usuario. La interfaz se construye con los widgets 
+        <code>AppBar</code>, <code>TextButton</code> y <code>AlertDialog</code>, personalizando colores, 
+        texto y estilo para lograr un diseño atractivo y funcional.
+    </p>
+    
+      <h3>Ejemplo 4 - en el siguiente codigo veras como ocupar un <cosde>Switch</cosde> sensillo</h3>
+        <div class="container2">
+          <div class="code-box">
+            <code>
+import 'package:flutter/material.dart';
+
+void main() {
+  runApp(MaterialApp(home: MyApp()));
+}
+
+class MyApp extends StatefulWidget {
+  @override
+  _State createState() => _State();
+}
+
+class _State extends State<MyApp> {
+  bool isSwitched = false;
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: AppBar(
+        title: const Text('Switch', style: TextStyle(color: Colors.lightGreen)),
+        backgroundColor: Colors.black,
+      ),
+      body: Center(
+        child: Switch(
+          value: isSwitched,
+          onChanged: (value) {
+            setState(() {
+              isSwitched = value;
+              print(isSwitched);
+            });
+          },
+          activeTrackColor: Colors.blue.shade900,
+          activeColor: Colors.green,
+        ),
+      ),
+    );
+  }
+}
+            </code>
+          </div>
+        </div>
+      <div >
+        <img src="assets/asd4.png" class="img">
+      </div>
+      <h3>que es un Switch?</h3>
+      <p>
+        En este ejemplo se muestra cómo usar el widget <strong>Switch</strong> en Flutter, 
+        el cual permite crear un interruptor deslizante que cambia entre dos estados: 
+        <em>activado</em> y <em>desactivado</em>. Al mover el interruptor, se ejecuta 
+        la función <code>onChanged()</code>, que actualiza el valor mediante 
+        <code>setState()</code> para reflejar el cambio en la interfaz. Este tipo de 
+        control es ideal para opciones de configuración o activación rápida de funciones 
+        dentro de una aplicación. Además, se personalizan los colores para hacerlo más 
+        visualmente atractivo.
+      </p>
+
+      <h3>Ejemplo 5 -en el siguiente codigo veras el uso del widget <code>GridView.builder</code> </h3>
+        <div class="container2">
+          <div class="code-box">
+            <code>
+import 'package:flutter/material.dart';
+
+void main() {
+  runApp(Myapp());
+}
+
+class Myapp extends StatelessWidget {
+  @override
+  Widget build(BuildContext context) {
+    return MaterialApp(
+      title: 'Read',
+      theme: ThemeData(
+        colorScheme: ColorScheme.fromSeed(seedColor: Colors.blue),
+        useMaterial3: true,
+      ),
+      home:  HomeScream(),
+    );
+  }
+}
+
+class HomeScream extends StatelessWidget {
+  final List<Map> myProducts =
+    List.generate(100000, (index)=> {"id":index,"name": "Producto $index"},
+    ).toList();
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: AppBar(
+        backgroundColor: Colors.black,
+        title: Text(
+          "GridView UTVAM",
+          style: TextStyle(
+            color: Colors.white
+          ),
+        ),
+      ),
+      body: Padding(padding: const EdgeInsets.all(8.0),
+        child: GridView.builder(gridDelegate:
+          const SliverGridDelegateWithMaxCrossAxisExtent(
+            maxCrossAxisExtent: 200,
+            childAspectRatio: 3/2,
+            crossAxisSpacing: 20,
+            mainAxisSpacing: 20,
+          ),
+          itemCount: myProducts.length,
+          itemBuilder: (BuildContext ctx, int index){
+            return Container(
+              alignment: Alignment.center,
+              decoration: BoxDecoration(
+                color: Colors.deepPurpleAccent,
+                borderRadius: BorderRadius.circular(15),
+              ),
+              child:  Text(myProducts[index]["name"],
+                style: TextStyle(
+                  color: Colors.amber,
+                  fontWeight: FontWeight.bold,
+                  fontSize: 20,
+                ),
+              ),
+            );
+          },
+        ),
+      ),
+    );
+  }
+}
+            </code>
+          </div>
+        </div>
+      <div >
+        <img src="assets/asd5.png" class="img" >
+      </div>
+      <h3>Qué es un widget <code>GridView.builder</code> </h3>
+      <p>
+        En este ejemplo se utiliza el widget <strong>GridView.builder</strong>, 
+        el cual permite crear una cuadrícula dinámica y eficiente para mostrar 
+        grandes cantidades de datos, como una lista de productos o imágenes. 
+        Cada elemento del grid se genera de forma automática a partir de una lista 
+        usando la propiedad <code>itemBuilder</code>. Además, el diseño se ajusta 
+        mediante el uso de <code>SliverGridDelegateWithMaxCrossAxisExtent</code>, 
+        que define el tamaño máximo de cada celda y los espacios entre ellas. 
+        Este tipo de vista es ideal para crear catálogos, galerías o interfaces 
+        con múltiples elementos visuales.
+      </p>
+      
+
+      <h3>Ejemplo 5 -en el siguiente codigo veras el uso del  widget <code>CheckboxListTile</code> </h3>
+        <div class="container2">
+          <div class="imgcode">
+            <img src="assets/asd6.png" alt="Imagen">
+          </div>
+          <div class="code-box">
+            <code>
+import 'package:flutter/material.dart';
+
+void main() {
+  runApp(MyApp());
+}
+
+class MyApp extends StatelessWidget {
+  @override
+  Widget build(BuildContext context) {
+    return MaterialApp(
+      title: 'Read',
+      theme: ThemeData(
+        colorScheme: ColorScheme.fromSeed(seedColor: Colors.blue),
+        useMaterial3: true,
+      ),
+      home: const MyHomePage(title: "Checkbox"),
+    );
+  }
+}
+
+class MyHomePage extends StatefulWidget {
+  const MyHomePage({Key? key, required this.title}) : super(key: key);
+  final String title;
+
+  @override
+  State<MyHomePage> createState() => _MyHomePageState();
+}
+
+class _MyHomePageState extends State<MyHomePage> {
+  // Variables para cada grupo de opciones
+  bool tallaM = false;
+  bool tallaL = false;
+  bool tallaS = false;
+
+  bool altura150 = false;
+  bool altura170 = false;
+  bool altura190 = false;
+
+  bool generoHombre = false;
+  bool generoMujer = false;
+  bool generoOtro = false;
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: AppBar(
+        backgroundColor: const Color.fromARGB(255, 226, 7, 255),
+        title: const Text(
+          "Checkbox",
+          style: TextStyle(color: Colors.black),
+        ),
+      ),
+      body: SingleChildScrollView(
+        child: Padding(
+          padding: const EdgeInsets.all(16.0),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              const Text(
+                "Selecciona tu talla:",
+                style: TextStyle(
+                    fontSize: 20,
+                    fontWeight: FontWeight.bold,
+                    color: Colors.purple),
+              ),
+              CheckboxListTile(
+                controlAffinity: ListTileControlAffinity.leading,
+                title: const Text("Talla S"),
+                value: tallaS,
+                onChanged: (value) {
+                  setState(() => tallaS = value!);
+                },
+              ),
+              CheckboxListTile(
+                controlAffinity: ListTileControlAffinity.leading,
+                title: const Text("Talla M"),
+                value: tallaM,
+                onChanged: (value) {
+                  setState(() => tallaM = value!);
+                },
+              ),
+              CheckboxListTile(
+                controlAffinity: ListTileControlAffinity.leading,
+                title: const Text("Talla L"),
+                value: tallaL,
+                onChanged: (value) {
+                  setState(() => tallaL = value!);
+                },
+              ),
+              const Divider(height: 30),
+
+              // ALTURA
+              const Text(
+                "Selecciona tu altura:",
+                style: TextStyle(
+                    fontSize: 20,
+                    fontWeight: FontWeight.bold,
+                    color: Colors.purple),
+              ),
+              CheckboxListTile(
+                controlAffinity: ListTileControlAffinity.leading,
+                title: const Text("1.50 m"),
+                value: altura150,
+                onChanged: (value) {
+                  setState(() => altura150 = value!);
+                },
+              ),
+              CheckboxListTile(
+                controlAffinity: ListTileControlAffinity.leading,
+                title: const Text("1.70 m"),
+                value: altura170,
+                onChanged: (value) {
+                  setState(() => altura170 = value!);
+                },
+              ),
+              CheckboxListTile(
+                controlAffinity: ListTileControlAffinity.leading,
+                title: const Text("1.90 m - 2.00 m"),
+                value: altura190,
+                onChanged: (value) {
+                  setState(() => altura190 = value!);
+                },
+              ),
+              const Divider(height: 30),
+
+              // GÉNERO
+              const Text(
+                "Selecciona tu género:",
+                style: TextStyle(
+                    fontSize: 20,
+                    fontWeight: FontWeight.bold,
+                    color: Colors.purple),
+              ),
+              CheckboxListTile(
+                controlAffinity: ListTileControlAffinity.leading,
+                title: const Text("Hombre"),
+                value: generoHombre,
+                onChanged: (value) {
+                  setState(() => generoHombre = value!);
+                },
+              ),
+              CheckboxListTile(
+                controlAffinity: ListTileControlAffinity.leading,
+                title: const Text("Mujer"),
+                value: generoMujer,
+                onChanged: (value) {
+                  setState(() => generoMujer = value!);
+                },
+              ),
+              CheckboxListTile(
+                controlAffinity: ListTileControlAffinity.leading,
+                title: const Text("Otro"),
+                value: generoOtro,
+                onChanged: (value) {
+                  setState(() => generoOtro = value!);
+                },
+              ),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+            </code>
+          </div>
+        </div>
+      <h3>Qué es un widget <code>CheckboxListTile</code>?</h3>
+      <p>
+        En este ejemplo se utiliza el widget <strong>CheckboxListTile</strong>, 
+        que permite crear listas de opciones con casillas de verificación integradas 
+        junto a un texto descriptivo. Cada <em>checkbox</em> representa una elección 
+        independiente que el usuario puede marcar o desmarcar. Mediante la función 
+        <code>onChanged()</code> y el uso de <code>setState()</code>, se actualiza el 
+        estado de la interfaz en tiempo real según las selecciones del usuario. 
+        Este tipo de widget es ideal para formularios, encuestas o configuraciones 
+        donde se permita seleccionar múltiples opciones simultáneamente.
+      </p>
+
+    <img src="https://dart.dev/assets/img/logo/dart-192.svg" alt="Logo Dart" class="dart">
+
+    <p class="pie_De_Paguina">
+      Esta página está diseñada para servir como referencia rápida y guía introductoria de Dart.  
+      Explora el menú superior para conocer cada sección y profundizar en este lenguaje cada vez más popular.
+    </p>  
+    <footer >
+      © 2025 Ejemplos Flutter | UTVAM
+    </footer>
+    </section>
+  </main>
+</body>
+
+</html>
